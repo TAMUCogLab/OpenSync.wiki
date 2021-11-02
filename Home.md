@@ -1,1 +1,10 @@
 Welcome to the OpenSync wiki!
+
+1. [What is OpenSync?](https://github.com/TAMUCogLab/OpenSync/wiki/What-is-OpenSync%3F)
+2. [Installation](https://github.com/TAMUCogLab/OpenSync/wiki/Installation)
+3. [Quick Start](https://github.com/TAMUCogLab/OpenSync/wiki/Quick-Start-(Demo))
+4. [API reference](https://github.com/TAMUCogLab/OpenSync/wiki/API-Reference)
+5. [Demo](https://github.com/TAMUCogLab/OpenSync/wiki/Demo)
+6. [Analyzing Data](https://github.com/TAMUCogLab/OpenSync/wiki/Analyzing-data-(.xdf))
+7. [Using OpenSync with PsychoPy](https://github.com/TAMUCogLab/OpenSync/wiki/OpenSync-and-Psychopy)
+8. [Extending OpenSync for New Devices](https://github.com/TAMUCogLab/OpenSync/wiki/Extending-OpenSync-for-New-Devices)
