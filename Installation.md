@@ -20,10 +20,17 @@ PsychoPy python distribution environment just in the way you install any python 
 
 ## Mac
 
-TBC
+1. Find the root catalogue (usually /Applications/PsychoPy.app/Contents/MacOS/python)
+
+2. Change the directory location: `cd /Applications/PsychoPy.app/Contents/MacOS`
+
+3. Run the following command `sudo python -m pip install OpenSync`
+
 
 ## Linux
 
-TBC
+Most recent versions of PsychoPy are offered as python packages to be installed into a given Python environment, for example, Anaconda.
+Simply activate this environment (for example, `conda activate myenv`) and pip install OpenSync within this environment:
+`pip install OpenSync`
 
 
