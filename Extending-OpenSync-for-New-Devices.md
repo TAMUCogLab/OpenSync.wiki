@@ -1,7 +1,7 @@
 Extending OpenSync for new devices can be done using the following modifications in devices SDKs and adding them to OpenSync:
 
 The example below shows how to extend OpenSync for g.tec Unicorn EEG device using its C++ SDK.
-(The source files for all the devices used in OpenSync are available at: [OpenSync Source Files](https://github.com/TAMUCogLab/OpenSync/tree/master/Source%20Files)
+(The source files for all the devices used in OpenSync are available at: [OpenSync Source Files](https://github.com/TAMUCogLab/OpenSync/tree/master/Source%20Files))
 1. Import the LSL library inside the device SDK.
 2. Define a stream with the number of stream channels (in this example there are 17 channels: 8 electrode channels + 6 channels for data validation and battery level + 3 channels for device gyroscope)
 3. Define an array or a structure including an array to store streams.
